@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "RTL Inspector",
+  "version": "0.1.0",
+  "description": "Audit Arabic, Hebrew and other right-to-left web interfaces locally.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Inspect page direction",
+    "default_popup": "popup.html"
+  }
+}
